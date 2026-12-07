@@ -196,3 +196,7 @@ To challenge a judgment, identify the exact profile, task Type URI and source pi
 ## Close-out disposition
 
 The bounded research result is three analytical profiles, 13 task versions, 37 canonical propositions, 111 judgments (74 conditional and 37 not established), four negative/control designs and ten challenge classes. The method exposes semantic seams without claiming exclusive detection, and permits negative findings and narrowing. Canonical cases and historical Consent judgments are preserved. No broader catalogue expansion is justified without a separate concrete research proposition. Pages publication is the intended consumption surface; no versioned release is warranted for this increment. Publication and final acceptance evidence remain tracked in #168.
+
+## Additional bounded composition
+
+The [bilateral delegated procurement worked example](bilateral-delegated-commitment.md) applies existing authority cases to exact-term agreement and observed-effect boundaries. It is outside this study's three-profile/111-judgment population.
